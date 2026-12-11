@@ -16,7 +16,7 @@ Możliwość zapisania wybranych filmów do watchlisty podczas przeglądania szc
 
 Możliwość pisania własnych recenzji razem z oceną od 1 do 10 na temat wybranych filmów podczas przeglądania szczegółów tych filmów za pomocą localstorage. Na osobnej podstronie możliwe jest przeglądanie tych recenzji oraz ich usuwanie.
 
-##Instalacja i uruchamianie
+## Instalacja i uruchamianie
 
 Wykonaj następująco: 
 
