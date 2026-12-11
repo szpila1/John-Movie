@@ -15,3 +15,15 @@ Możliwość zapisania wybranych filmów do watchlisty podczas przeglądania szc
 **Recencje**
 
 Możliwość pisania własnych recenzji razem z oceną od 1 do 10 na temat wybranych filmów podczas przeglądania szczegółów tych filmów za pomocą localstorage. Na osobnej podstronie możliwe jest przeglądanie tych recenzji oraz ich usuwanie.
+
+##Instalacja i uruchamianie
+
+Wykonaj następująco: 
+
+Pobierz program z githuba za pomocą "git clone https://github.com/szpila1/John-Movie.git"
+
+Wejdź do folderu za pomocą "cd John-Movie"
+
+Po wejściu na folder należy wykonać "npm install" aby zainstalować wszystkie potrzebne biblioteki
+
+Wygeneruj token API z TMDB poprzez darmową subskrypcje i w pliku .env uzupełnij kod za pomocą tego tokenu na miejscu wskazującego poprawne miejsce tekstu.
