@@ -27,3 +27,7 @@ Wejdź do folderu za pomocą "cd John-Movie"
 Po wejściu na folder należy wykonać "npm install" aby zainstalować wszystkie potrzebne biblioteki
 
 Wygeneruj token API z TMDB poprzez darmową subskrypcje i w pliku .env uzupełnij kod za pomocą tego tokenu na miejscu wskazującego poprawne miejsce tekstu.
+
+Uruchamiasz program za pomocą "npm run dev"
+
+👍
