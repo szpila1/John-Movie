@@ -10,11 +10,9 @@ export default function Movie() {
         return JSON.parse(localStorage.getItem("watchList")) || [];
     });
 
-    // Stan formularza recenzji
     const [reviewText, setReviewText] = useState("");
     const [reviewRating, setReviewRating] = useState(5);
 
-    // Pobieranie filmu z API
     useEffect(() => {
         setMovie(null);
 
@@ -29,7 +27,6 @@ export default function Movie() {
             .catch(error => console.error("Błąd:", error));
     }, [movieId]);
 
-    // Dodawanie filmu do watchlisty
     function addToWatchList() {
         const alreadyAdded = watchList.some(
             item => item.id === movie.id
@@ -48,7 +45,6 @@ export default function Movie() {
         alert("Film dodano do watchlisty!");
     }
 
-    // Dodawanie recenzji
     function addReview() {
         if (!reviewText.trim()) {
             alert("Napisz treść recenzji!");
@@ -77,7 +73,6 @@ export default function Movie() {
         alert("Recenzja została dodana!");
     }
 
-    // Oczekiwanie na pobranie filmu
     if (!movie) {
         return <p>Ładowanie filmu...</p>;
     }
@@ -124,7 +119,6 @@ export default function Movie() {
                 </div>
             </div>
 
-            {/* Formularz recenzji */}
             <div className="review-form">
 
                 <h2>Napisz recenzję</h2>
